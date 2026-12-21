@@ -1,0 +1,33 @@
+{
+ "n": 3354,
+ "name": "Statistics & Averages Study Coach",
+ "function": "plans a friendly study routine for data sets: sessions, exercises, review and streak goal",
+ "palette": "#84cc16",
+ "layout": "split",
+ "port": 33540,
+ "defaults": [
+  4.0,
+  22.0,
+  8.0,
+  25.0
+ ],
+ "result": [
+  1.47,
+  32.0,
+  22.0,
+  16.0
+ ],
+ "inputs": [
+  "Sessions per week",
+  "Minutes per session",
+  "Exercises per session",
+  "Review share (%)"
+ ],
+ "outputs": [
+  "Hours per week",
+  "Exercises per week",
+  "Review minutes/week",
+  "4-week streak goal (sessions)"
+ ],
+ "logo_svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 120 120\"><rect width=\"120\" height=\"120\" rx=\"26\" fill=\"#0b0f14\"/><path d=\"M24 100 V58 M52 100 V30 M80 100 V72 M104 100 V44\" stroke=\"#84cc16\" stroke-width=\"13\" stroke-linecap=\"round\"/></svg>"
+}
